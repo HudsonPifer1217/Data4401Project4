@@ -8,7 +8,16 @@
  - `sunset_sunrise`: `content` Sun near the horizon, or an orange/pink sky
  - `leading_lines`: `composition` A street, path, or row of buildings pulls the eye toward a vanishing point.
  - `close_up`: `composition` The main subject fills more than half the frame
-
+ - `candid`: `composition` The photo shows a person or people acting naturally rather than clearly posing for the camera. The person/people must be notable in the photo, not just a small part of the background.
+- `historic_structure`: `content` The photo contains a recognizable historic structure or monument, such as a castle, cathedral, palace, ancient ruins, or Stonehenge. The structure does not have to be the main subject, but it should be noticeable.
+- `food_or_drink`: `content` Food or a beverage is clearly visible and is a noticeable part of the photo. Food or drink can count even if a person is the main subject. A recognizable drink container, such as a soda can, counts. Empty plates, cups, or barrels do not count unless food or a drink is visible or clearly identifiable.
+- `child_present`: `content` A baby, toddler, or child is clearly visible anywhere in the photo. The child does not have to be the main subject.
+- `person_scale`: `composition` Describes the size of the largest visible person relative to the height of the image.
+  - `no_person`: No person is visible.
+  - `small`: The largest visible person occupies less than one-quarter of the image height. Can also be someone present in the background.
+  - `medium`: The largest visible person occupies at least one-quarter but less than one-half of the image height.
+  - `large`: The largest visible person occupies at least one-half of the image height.
+  - Edge case: If only a minor part of a person is visible, mark as no_person. If face or majority of body is visible, mark as small, medium, or large.
  - `sky_majority`: `composition` The sky fills 1/3-1/2 of the photo.
  - `night_or_day`: `content` The photo taken at night (lower exposure, more darker hues) or day (higher exposure, lighter hues).
  - `nature_or_city`: `content` The photo is taken in nature (trees, hills, plants, ocean, rivers, grass, lakes, volcano, animals, etc.) or city (cars, buildings, alleyways, etc.).
