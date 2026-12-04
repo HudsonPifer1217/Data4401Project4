@@ -4,3 +4,6 @@ pandas
 openpyxl
 matplotlib
 Pillow
+seaborn 
+scikit-learn 
+ipykernel
