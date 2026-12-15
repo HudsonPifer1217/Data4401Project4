@@ -1,0 +1,11 @@
+subset,num_features,features,head_only_holdout1_accuracy,holdout1_correct,holdout1_accuracy,holdout1_log_loss
+subset_02,5,"street_or_road, child_present, snow_or_ice, night_or_day, concert_present",0.6000000238418579,15,0.75,0.7318151927785947
+subset_04,5,"street_or_road, historic_structure, overhead_view, board_game, person_scale",0.6000000238418579,15,0.75,0.7333856548415497
+subset_08,8,"people_main_subject, street_or_road, sunset_sunrise, leading_lines, food_or_drink, board_game, snow_or_ice, concert_present",0.6000000238418579,15,0.75,0.7345355664379895
+subset_06,11,"street_or_road, leading_lines, close_up, candid, historic_structure, child_present, arid_landscape, overhead_view, board_game, concert_present, person_scale",0.6000000238418579,15,0.75,0.7363253416726365
+subset_07,11,"people_main_subject, sunset_sunrise, leading_lines, arid_landscape, overhead_view, board_game, snow_or_ice, sky_majority, night_or_day, nature_or_city, concert_present",0.6000000238418579,15,0.75,0.7392403095960617
+subset_09,9,"people_main_subject, street_or_road, close_up, historic_structure, food_or_drink, child_present, indoor, overhead_view, rule_of_thirds",0.6000000238418579,15,0.75,0.74079567163717
+subset_03,11,"sunset_sunrise, close_up, candid, historic_structure, child_present, indoor, overhead_view, board_game, sky_majority, concert_present, rule_of_thirds",0.6000000238418579,15,0.75,0.7421651643235236
+subset_01,4,"child_present, overhead_view, snow_or_ice, person_scale",0.6000000238418579,15,0.75,0.7462997239315883
+subset_05,10,"people_main_subject, sunset_sunrise, close_up, historic_structure, child_present, board_game, snow_or_ice, nature_or_city, concert_present, rule_of_thirds",0.6000000238418579,15,0.75,0.7465937525965274
+subset_10,11,"people_main_subject, sunset_sunrise, leading_lines, close_up, historic_structure, arid_landscape, indoor, overhead_view, night_or_day, concert_present, rule_of_thirds",0.6000000238418579,15,0.75,0.7470770286861808
